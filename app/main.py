@@ -124,7 +124,7 @@ def create_order(
         product_name=reserved["name"],
         quantity=data.quantity,
         unit_price=unit_price,
-        total=unit_price * data.quantity,
+        total=unit_price,
     )
     session.add(order)
     session.commit()
